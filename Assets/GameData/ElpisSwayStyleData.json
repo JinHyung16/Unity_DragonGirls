@@ -1,0 +1,62 @@
+[
+    {
+        "Id": 1,
+        "ElpisId": 4,
+        "BankSpeedUp": 0.25,
+        "BankSwayDamp": 0.5,
+        "BankStiffness": 18,
+        "BankStiffnessPerBone": 0.88,
+        "BankDampingRatio": 0.4,
+        "TurnRateFull": 8,
+        "TurnHoldSeconds": 0.4,
+        "TurnSpeed": 0.6,
+        "FlapScale": 1.2,
+        "FilePath": "ClientScriptableObjectData/ElpisSwayStyleData",
+        "FolderPath": "ClientScriptableObjectData"
+    },
+    {
+        "Id": 2,
+        "ElpisId": 1,
+        "BankSpeedUp": 0,
+        "BankSwayDamp": 0,
+        "BankStiffness": 12,
+        "BankStiffnessPerBone": 0.9,
+        "BankDampingRatio": 0.5,
+        "TurnRateFull": 8,
+        "TurnHoldSeconds": 0.4,
+        "TurnSpeed": 1,
+        "FlapScale": 1.2,
+        "FilePath": "ClientScriptableObjectData/ElpisSwayStyleData",
+        "FolderPath": "ClientScriptableObjectData"
+    },
+    {
+        "Id": 3,
+        "ElpisId": 2,
+        "BankSpeedUp": 0.25,
+        "BankSwayDamp": 0.5,
+        "BankStiffness": 18,
+        "BankStiffnessPerBone": 0.88,
+        "BankDampingRatio": 0.4,
+        "TurnRateFull": 8,
+        "TurnHoldSeconds": 0.4,
+        "TurnSpeed": 0.6,
+        "FlapScale": 1.2,
+        "FilePath": "ClientScriptableObjectData/ElpisSwayStyleData",
+        "FolderPath": "ClientScriptableObjectData"
+    },
+    {
+        "Id": 4,
+        "ElpisId": 3,
+        "BankSpeedUp": 0.25,
+        "BankSwayDamp": 0.5,
+        "BankStiffness": 18,
+        "BankStiffnessPerBone": 0.88,
+        "BankDampingRatio": 0.4,
+        "TurnRateFull": 8,
+        "TurnHoldSeconds": 0.4,
+        "TurnSpeed": 0.6,
+        "FlapScale": 1.2,
+        "FilePath": "ClientScriptableObjectData/ElpisSwayStyleData",
+        "FolderPath": "ClientScriptableObjectData"
+    }
+]

@@ -1,0 +1,211 @@
+[
+    {
+        "Id": 1,
+        "ElpisSwayStyleId": 1,
+        "Order": 0,
+        "BankScale": 0.15,
+        "BankDegrees": -12,
+        "BankDegreesPerBone": -3,
+        "TurnAmplitude": 1.5,
+        "FilePath": "ClientScriptableObjectData/ElpisSwayStyleWaveData",
+        "FolderPath": "ClientScriptableObjectData"
+    },
+    {
+        "Id": 2,
+        "ElpisSwayStyleId": 1,
+        "Order": 1,
+        "BankScale": -0.15,
+        "BankDegrees": -12,
+        "BankDegreesPerBone": -3,
+        "TurnAmplitude": 1.5,
+        "FilePath": "ClientScriptableObjectData/ElpisSwayStyleWaveData",
+        "FolderPath": "ClientScriptableObjectData"
+    },
+    {
+        "Id": 3,
+        "ElpisSwayStyleId": 1,
+        "Order": 2,
+        "BankScale": 0,
+        "BankDegrees": -3,
+        "BankDegreesPerBone": -2,
+        "TurnAmplitude": 1,
+        "FilePath": "ClientScriptableObjectData/ElpisSwayStyleWaveData",
+        "FolderPath": "ClientScriptableObjectData"
+    },
+    {
+        "Id": 4,
+        "ElpisSwayStyleId": 1,
+        "Order": 3,
+        "BankScale": 0,
+        "BankDegrees": -5,
+        "BankDegreesPerBone": -3,
+        "TurnAmplitude": 1,
+        "FilePath": "ClientScriptableObjectData/ElpisSwayStyleWaveData",
+        "FolderPath": "ClientScriptableObjectData"
+    },
+    {
+        "Id": 5,
+        "ElpisSwayStyleId": 1,
+        "Order": 4,
+        "BankScale": 0,
+        "BankDegrees": -5,
+        "BankDegreesPerBone": -3,
+        "TurnAmplitude": 1,
+        "FilePath": "ClientScriptableObjectData/ElpisSwayStyleWaveData",
+        "FolderPath": "ClientScriptableObjectData"
+    },
+    {
+        "Id": 6,
+        "ElpisSwayStyleId": 2,
+        "Order": 0,
+        "BankScale": 0,
+        "BankDegrees": 0,
+        "BankDegreesPerBone": 0,
+        "TurnAmplitude": 1,
+        "FilePath": "ClientScriptableObjectData/ElpisSwayStyleWaveData",
+        "FolderPath": "ClientScriptableObjectData"
+    },
+    {
+        "Id": 7,
+        "ElpisSwayStyleId": 2,
+        "Order": 1,
+        "BankScale": 0,
+        "BankDegrees": 0,
+        "BankDegreesPerBone": 0,
+        "TurnAmplitude": 1,
+        "FilePath": "ClientScriptableObjectData/ElpisSwayStyleWaveData",
+        "FolderPath": "ClientScriptableObjectData"
+    },
+    {
+        "Id": 8,
+        "ElpisSwayStyleId": 2,
+        "Order": 2,
+        "BankScale": 0,
+        "BankDegrees": -3,
+        "BankDegreesPerBone": -2,
+        "TurnAmplitude": 1,
+        "FilePath": "ClientScriptableObjectData/ElpisSwayStyleWaveData",
+        "FolderPath": "ClientScriptableObjectData"
+    },
+    {
+        "Id": 9,
+        "ElpisSwayStyleId": 2,
+        "Order": 3,
+        "BankScale": 0,
+        "BankDegrees": -5,
+        "BankDegreesPerBone": -3,
+        "TurnAmplitude": 1,
+        "FilePath": "ClientScriptableObjectData/ElpisSwayStyleWaveData",
+        "FolderPath": "ClientScriptableObjectData"
+    },
+    {
+        "Id": 10,
+        "ElpisSwayStyleId": 3,
+        "Order": 0,
+        "BankScale": 0.15,
+        "BankDegrees": -12,
+        "BankDegreesPerBone": -3,
+        "TurnAmplitude": 1.5,
+        "FilePath": "ClientScriptableObjectData/ElpisSwayStyleWaveData",
+        "FolderPath": "ClientScriptableObjectData"
+    },
+    {
+        "Id": 11,
+        "ElpisSwayStyleId": 3,
+        "Order": 1,
+        "BankScale": -0.15,
+        "BankDegrees": -12,
+        "BankDegreesPerBone": -3,
+        "TurnAmplitude": 1.5,
+        "FilePath": "ClientScriptableObjectData/ElpisSwayStyleWaveData",
+        "FolderPath": "ClientScriptableObjectData"
+    },
+    {
+        "Id": 12,
+        "ElpisSwayStyleId": 3,
+        "Order": 2,
+        "BankScale": 0,
+        "BankDegrees": -3,
+        "BankDegreesPerBone": -2,
+        "TurnAmplitude": 1,
+        "FilePath": "ClientScriptableObjectData/ElpisSwayStyleWaveData",
+        "FolderPath": "ClientScriptableObjectData"
+    },
+    {
+        "Id": 13,
+        "ElpisSwayStyleId": 3,
+        "Order": 3,
+        "BankScale": 0,
+        "BankDegrees": -5,
+        "BankDegreesPerBone": -3,
+        "TurnAmplitude": 1,
+        "FilePath": "ClientScriptableObjectData/ElpisSwayStyleWaveData",
+        "FolderPath": "ClientScriptableObjectData"
+    },
+    {
+        "Id": 14,
+        "ElpisSwayStyleId": 3,
+        "Order": 4,
+        "BankScale": 0,
+        "BankDegrees": -5,
+        "BankDegreesPerBone": -3,
+        "TurnAmplitude": 1,
+        "FilePath": "ClientScriptableObjectData/ElpisSwayStyleWaveData",
+        "FolderPath": "ClientScriptableObjectData"
+    },
+    {
+        "Id": 15,
+        "ElpisSwayStyleId": 4,
+        "Order": 0,
+        "BankScale": 0.15,
+        "BankDegrees": -12,
+        "BankDegreesPerBone": -3,
+        "TurnAmplitude": 1.5,
+        "FilePath": "ClientScriptableObjectData/ElpisSwayStyleWaveData",
+        "FolderPath": "ClientScriptableObjectData"
+    },
+    {
+        "Id": 16,
+        "ElpisSwayStyleId": 4,
+        "Order": 1,
+        "BankScale": -0.15,
+        "BankDegrees": -12,
+        "BankDegreesPerBone": -3,
+        "TurnAmplitude": 1.5,
+        "FilePath": "ClientScriptableObjectData/ElpisSwayStyleWaveData",
+        "FolderPath": "ClientScriptableObjectData"
+    },
+    {
+        "Id": 17,
+        "ElpisSwayStyleId": 4,
+        "Order": 2,
+        "BankScale": 0,
+        "BankDegrees": -3,
+        "BankDegreesPerBone": -2,
+        "TurnAmplitude": 1,
+        "FilePath": "ClientScriptableObjectData/ElpisSwayStyleWaveData",
+        "FolderPath": "ClientScriptableObjectData"
+    },
+    {
+        "Id": 18,
+        "ElpisSwayStyleId": 4,
+        "Order": 3,
+        "BankScale": 0,
+        "BankDegrees": -5,
+        "BankDegreesPerBone": -3,
+        "TurnAmplitude": 1,
+        "FilePath": "ClientScriptableObjectData/ElpisSwayStyleWaveData",
+        "FolderPath": "ClientScriptableObjectData"
+    },
+    {
+        "Id": 19,
+        "ElpisSwayStyleId": 4,
+        "Order": 4,
+        "BankScale": 0,
+        "BankDegrees": -5,
+        "BankDegreesPerBone": -3,
+        "TurnAmplitude": 1,
+        "FilePath": "ClientScriptableObjectData/ElpisSwayStyleWaveData",
+        "FolderPath": "ClientScriptableObjectData"
+    }
+]
